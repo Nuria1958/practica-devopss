@@ -34,18 +34,14 @@ Salida esperada:
 Fecha: ...
 ```
 
-## Práctica 2 – Automatización con scripts Bash (`laboratorio_automatizacion/`)
+## Práctica 2: Automatización con scripts Bash (`laboratorio_automatizacion/`)
 
-`setup.sh` automatiza la preparación de un ambiente de desarrollo:
+Scripts: `setup.sh`, `entorno.sh`, `logging.sh`, `validar.sh`, `reporte.sh` y `pipeline.sh`.
 
-1. Crea la estructura de carpetas `proyecto_<usuario>/{src,docs,tests,logs,config}`
-2. Registra información en `registro.log`
-3. Valida el espacio de trabajo
-4. Genera `reporte.txt`
+La evidencia de ejecución, las reflexiones y las respuestas de la actividad de cierre están en
+[`laboratorio_automatizacion/PRACTICA2.md`](laboratorio_automatizacion/PRACTICA2.md).
 
 ```bash
 cd laboratorio_automatizacion
-chmod +x setup.sh
-./setup.sh tu_nombre
-cat reporte.txt
+./pipeline.sh
 ```

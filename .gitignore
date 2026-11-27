@@ -1,3 +1,5 @@
-laboratorio_automatizacion/proyecto_*/
-laboratorio_automatizacion/registro.log
-laboratorio_automatizacion/reporte.txt
+# Generados al ejecutar los scripts
+laboratorio_automatizacion/proyecto/
+laboratorio_automatizacion/DevOps2026/
+laboratorio_automatizacion/build/
+laboratorio_automatizacion/ejecuciones.log
